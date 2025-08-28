@@ -1,0 +1,25 @@
+{
+  "name": "tech-docs",
+  "version": "1.0.0",
+  "description": "技术文档中心 - 前端后端开发指南",
+  "scripts": {
+    "dev": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview",
+    "serve": "vitepress serve"
+  },
+  "keywords": [
+    "vitepress",
+    "documentation",
+    "flutter",
+    "vue"
+  ],
+  "dependencies": {
+    "vitepress": "^1.6.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "markdown-it": "^14.1.0",
+    "markdown-it-table-of-contents": "^0.9.0"
+  }
+}
